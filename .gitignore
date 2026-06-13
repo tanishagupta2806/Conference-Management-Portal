@@ -1,0 +1,7 @@
+node_modules/
+backend/uploads/
+backend/.env
+frontend/.env
+*.log
+dispatch_log.txt
+Expected_Papers.xlsx
